@@ -8,5 +8,6 @@ struct GemPriceWidgetBundle: WidgetBundle {
     var body: some Widget {
         SmallPriceWidget()
         MediumPriceWidget()
+        WalletWidget()
     }
 }
